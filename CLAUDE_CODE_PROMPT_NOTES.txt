@@ -1,0 +1,123 @@
+CLAUDE CODE PROMPT AND IMPLEMENTATION NOTES
+===========================================
+
+PROMPT USED
+-----------
+
+Build a single static call-list dashboard page for Sales Development reps using the complete 1,200-account dataset.
+
+First inspect the repository for the provided CSV, JSON, or API configuration. If the data files exist, load them from the project's data directory. Use the ranked call-list CSV as the source of truth and join it with `notion_flagged_accounts_q3_2026.csv` for the `converted_to_paid` flag. Do not hard-code account records into the UI.
+
+Use a replaceable local CSV data adapter for the first version. Keep data loading and CSV parsing separate from the table, search, filtering, and account-detail UI so the local adapter can later be replaced by an API without rewriting the page.
+
+The expected call-list schema is:
+
+- `account_id`
+- `account_name`
+- `rank`
+- `score`
+- `domain_type`
+- `reason`
+
+The paid-status file should contain:
+
+- `account_id`
+- `converted_to_paid`
+
+The page must:
+
+1. Load and expose all 1,200 ranked accounts, preserving the supplied rank.
+2. Search by account ID or account name.
+3. Trim leading and trailing whitespace from search input.
+4. Ignore letter case when matching.
+5. Allow an account to be selected from a picker or account list.
+6. Show the selected account's rank out of 1,200, score, priority band, and one-line reason.
+7. Derive priority bands from score:
+   - 80–100: Call now
+   - 50–79: Call this week
+   - 0–49: Nurture
+8. Support filtering to Call now accounts only and sorting them by rank.
+9. Interpret a request for the highest-ranked account whose `domain_type` is `university` or `k12_school`.
+10. Show a clear message when an account is not in the current list. Do not crash, show a blank page, or invent a score or reason.
+11. Mark accounts where `converted_to_paid = TRUE` as already paying customers.
+12. Ensure every displayed account has a visible score and nonblank reason.
+
+The dashboard should be dependency-light and static unless a backend is required by the available data source. Include responsive styling appropriate for an internal operations tool. Use a focused, readable data hierarchy so reps can move quickly between calls.
+
+If the real 1,200-account export is unavailable, create clearly labeled demo fixtures only for development. Do not present generated demo records as production data.
+
+Document the data-file locations, expected CSV headers, paid-account join, local run command, and the steps required to replace the CSV adapter with an API later.
+
+Before considering the work complete, verify that all 1,200 rows load, every visible row has a score and reason, ranks are unique and preserved, the lookup variations work, the unknown-account state is graceful, and the paid-account join correctly marks all `converted_to_paid = TRUE` records.
+
+
+IMPLEMENTATION NOTES
+--------------------
+
+1. Data source
+
+Use these local files for the first version:
+
+- `data/call_list.csv`
+- `data/notion_flagged_accounts_q3_2026.csv`
+
+The real export can replace these files without changing the UI when it uses the documented headers.
+
+2. Data adapter
+
+Keep the CSV loading and normalization in a dedicated adapter. The UI should receive normalized account objects rather than raw CSV rows. This makes a future API migration straightforward.
+
+3. Normalization
+
+Normalize lookup values with trim plus lowercase. This ensures that values such as ` ACC-10342 `, `ACC-10342`, and `acc-10342` resolve to the same account.
+
+4. Lookup behavior
+
+Support both exact account lookup and filtered partial search by account name, ID, domain, or reason. A picker should contain every loaded account, not only the top-ranked records.
+
+5. Priority logic
+
+Derive the priority band from the numeric score. When the Call now filter is selected, sort the remaining rows by the supplied rank in ascending order.
+
+6. Intent interpretation
+
+Recognize higher-level requests such as “highest-ranked university or k12_school.” Select the highest-ranked matching account and show its rank, score, band, and reason. The demo fixture places the highest school/university match outside the top 100 and gives its reason a student-sign-up reference.
+
+7. Paid-account join
+
+Join the paid-status file by normalized `account_id`. Treat `TRUE`, `true`, `1`, `yes`, and `y` as true values. Show a clear paid-customer indicator in both the table and selected-account brief.
+
+8. Error handling
+
+An unknown account should show a clear not-in-list message while keeping the rest of the page usable. A data-loading failure should show an explanatory source-unavailable state rather than a blank page.
+
+9. Demo validation cases
+
+Validate these patterns before replacing the fixtures with the real export:
+
+- A normal ID lookup
+- An ID with leading whitespace
+- A lowercase ID
+- An account-name lookup
+- An unknown ID
+- The final account in the 1,200-row list
+- The highest-ranked university or K-12 account
+- A Call now-only filtered view ordered by rank
+- A paid account selected from the list
+
+10. Documentation
+
+Document where the CSV files belong, their required headers, how the paid-account join works, how to run the page locally, and how to replace the local adapter with an API.
+
+11. Quality checks
+
+Before handoff, confirm:
+
+- Exactly 1,200 call-list rows load.
+- Account IDs are unique.
+- Ranks are unique and cover the expected ranked range.
+- Scores are numeric and within 0–100.
+- Reasons are nonblank.
+- Paid flags join to valid account IDs.
+- The JavaScript passes a syntax check.
+- The route manifest and data files return successfully from the static server.
