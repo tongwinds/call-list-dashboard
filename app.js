@@ -10,6 +10,7 @@ const state = {
   priority: 'all',
   domain: 'all',
   sort: 'rank-asc',
+  hidePaid: false,
   loadedAt: null,
 };
 
@@ -93,7 +94,8 @@ function getFilteredAccounts() {
     const matchesQuery = !query || [account.id, account.name, account.domain, account.reason].some((field) => normalise(field).includes(query));
     const matchesPriority = state.priority === 'all' || account.band === state.priority;
     const matchesDomain = state.domain === 'all' || account.domain === state.domain;
-    return matchesQuery && matchesPriority && matchesDomain;
+    const matchesPaid = !state.hidePaid || !account.paid;
+    return matchesQuery && matchesPriority && matchesDomain && matchesPaid;
   });
   accounts = [...accounts].sort((a, b) => {
     if (state.sort === 'score-desc') return b.score - a.score || a.rank - b.rank;
@@ -148,7 +150,7 @@ function renderControls() {
   const domains = [...new Set(state.accounts.map((account) => account.domain))].sort((a, b) => a.localeCompare(b));
   const priorityButtons = ['all', 'Call now', 'Call this week', 'Nurture'].map((priority) => `<button type="button" class="${state.priority === priority ? 'active' : ''}" data-priority="${escapeHtml(priority)}">${priority === 'all' ? 'All accounts' : priority}</button>`).join('');
   const domainOptions = ['<option value="all">All domain types</option>', ...domains.map((domain) => `<option value="${escapeHtml(domain)}" ${state.domain === domain ? 'selected' : ''}>${escapeHtml(titleCase(domain))}</option>`)].join('');
-  return `<div class="controls" aria-label="Queue filters"><div class="segmented">${priorityButtons}</div><select id="domain-filter" class="control-select" aria-label="Filter by domain type">${domainOptions}</select><select id="sort-filter" class="control-select" aria-label="Sort accounts"><option value="rank-asc" ${state.sort === 'rank-asc' ? 'selected' : ''}>Sort: rank</option><option value="score-desc" ${state.sort === 'score-desc' ? 'selected' : ''}>Sort: score high to low</option><option value="name-asc" ${state.sort === 'name-asc' ? 'selected' : ''}>Sort: account name</option></select></div>`;
+  return `<div class="controls" aria-label="Queue filters"><div class="segmented">${priorityButtons}</div><label class="toggle-control"><input id="hide-paid" type="checkbox" ${state.hidePaid ? 'checked' : ''} /><span>Hide paying customers</span></label><select id="domain-filter" class="control-select" aria-label="Filter by domain type">${domainOptions}</select><select id="sort-filter" class="control-select" aria-label="Sort accounts"><option value="rank-asc" ${state.sort === 'rank-asc' ? 'selected' : ''}>Sort: rank</option><option value="score-desc" ${state.sort === 'score-desc' ? 'selected' : ''}>Sort: score high to low</option><option value="name-asc" ${state.sort === 'name-asc' ? 'selected' : ''}>Sort: account name</option></select></div>`;
 }
 
 function renderTable(accounts) {
@@ -228,6 +230,7 @@ function bindEvents() {
   document.querySelector('#search-button')?.addEventListener('click', submitLookup);
   document.querySelector('[data-intent]')?.addEventListener('click', (event) => { state.query = event.currentTarget.dataset.intent; state.notFound = ''; render(); submitLookup(); });
   document.querySelector('#account-picker')?.addEventListener('change', (event) => { state.selectedId = event.target.value; state.notFound = ''; state.intentMessage = ''; render(); });
+  document.querySelector('#hide-paid')?.addEventListener('change', (event) => { state.hidePaid = event.target.checked; render(); });
   document.querySelector('#domain-filter')?.addEventListener('change', (event) => { state.domain = event.target.value; render(); });
   document.querySelector('#sort-filter')?.addEventListener('change', (event) => { state.sort = event.target.value; render(); });
   document.querySelectorAll('[data-priority]').forEach((button) => button.addEventListener('click', () => { state.priority = button.dataset.priority; if (state.priority === 'Call now') state.sort = 'rank-asc'; render(); }));

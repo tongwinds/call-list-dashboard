@@ -80,6 +80,8 @@ h1 { max-width: 690px; margin: 0; font-size: clamp(40px, 5vw, 72px); line-height
 .segmented button { border: 0; border-right: 1px solid var(--line); color: var(--muted); background: transparent; padding: 8px 11px; font-size: 12px; }
 .segmented button:last-child { border-right: 0; }
 .segmented button.active { color: #fff; background: var(--blue); }
+.toggle-control { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--card); padding: 8px 11px; color: var(--ink); font-size: 12px; white-space: nowrap; }
+.toggle-control input { width: 15px; height: 15px; accent-color: var(--blue); margin: 0; }
 .control-select { border: 1px solid var(--line); background: #fff; padding: 8px 29px 8px 10px; color: var(--ink); font-size: 12px; }
 .table-scroll { overflow: auto; max-height: 690px; }
 table { width: 100%; border-collapse: collapse; min-width: 760px; }
