@@ -1,0 +1,1201 @@
+account_id,account_name,rank,score,domain_type,reason
+ACC-10001,Aster Labs,1,98,saas,Expansion intent is rising across the platform team; the account is ready for a focused opening.
+ACC-10002,Morgan Diaz 0002,2,81,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10003,Jordan Grant 0003,3,64,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10004,Casey Jensen 0004,4,47,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10005,Riley Adams 0005,5,30,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10006,Taylor Diaz 0006,6,94,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10007,Quinn Grant 0007,7,77,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10008,Reese Jensen 0008,8,60,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10009,Cameron Adams 0009,9,43,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10010,Parker Diaz 0010,10,26,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10011,Sage Grant 0011,11,90,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10012,Drew Jensen 0012,12,73,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10013,Avery Adams 0013,13,56,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10014,Morgan Diaz 0014,14,39,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10015,Jordan Grant 0015,15,22,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10016,Casey Jensen 0016,16,86,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10017,Riley Adams 0017,17,69,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10018,Taylor Diaz 0018,18,52,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10342,Northwind Foods,19,91,retail,Recent buying activity and a high-intent page visit make this a call-now account.
+ACC-10019,Quinn Grant 0019,20,35,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10020,Reese Jensen 0020,21,18,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10021,Cameron Adams 0021,22,82,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10022,Parker Diaz 0022,23,65,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10023,Sage Grant 0023,24,48,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10024,Drew Jensen 0024,25,31,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10025,Avery Adams 0025,26,95,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10026,Morgan Diaz 0026,27,78,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10027,Jordan Grant 0027,28,61,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10028,Casey Jensen 0028,29,44,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10029,Riley Adams 0029,30,27,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10030,Taylor Diaz 0030,31,91,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10031,Quinn Grant 0031,32,74,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10032,Reese Jensen 0032,33,57,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10033,Cameron Adams 0033,34,40,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10034,Parker Diaz 0034,35,23,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10035,Sage Grant 0035,36,87,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10036,Drew Jensen 0036,37,70,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10037,Avery Adams 0037,38,53,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10038,Morgan Diaz 0038,39,36,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10039,Jordan Grant 0039,40,19,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10040,Casey Jensen 0040,41,83,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10041,Riley Adams 0041,42,66,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10042,Taylor Diaz 0042,43,49,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10587,Meridian Health,44,84,healthcare,A new operations stakeholder is active this week and gives the rep a timely opening line.
+ACC-10043,Quinn Grant 0043,45,32,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10044,Reese Jensen 0044,46,96,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10045,Cameron Adams 0045,47,79,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10046,Parker Diaz 0046,48,62,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10047,Sage Grant 0047,49,45,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10048,Drew Jensen 0048,50,28,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10049,Avery Adams 0049,51,92,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10050,Morgan Diaz 0050,52,75,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10051,Jordan Grant 0051,53,58,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10052,Casey Jensen 0052,54,41,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10053,Riley Adams 0053,55,24,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10054,Taylor Diaz 0054,56,88,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10055,Quinn Grant 0055,57,71,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10056,Reese Jensen 0056,58,54,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10057,Cameron Adams 0057,59,37,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10058,Parker Diaz 0058,60,20,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10059,Sage Grant 0059,61,84,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10060,Drew Jensen 0060,62,67,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10061,Avery Adams 0061,63,50,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10062,Morgan Diaz 0062,64,33,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10063,Jordan Grant 0063,65,97,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10064,Casey Jensen 0064,66,80,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10065,Riley Adams 0065,67,63,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10066,Taylor Diaz 0066,68,46,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10067,Quinn Grant 0067,69,29,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10068,Reese Jensen 0068,70,93,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10069,Cameron Adams 0069,71,76,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10070,Parker Diaz 0070,72,59,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10071,Sage Grant 0071,73,42,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10072,Drew Jensen 0072,74,25,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10073,Avery Adams 0073,75,89,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10074,Morgan Diaz 0074,76,72,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10075,Jordan Grant 0075,77,55,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10076,Casey Jensen 0076,78,38,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10077,Riley Adams 0077,79,21,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10078,Taylor Diaz 0078,80,85,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10079,Quinn Grant 0079,81,68,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10080,Reese Jensen 0080,82,51,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10081,Cameron Adams 0081,83,34,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10082,Parker Diaz 0082,84,98,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10083,Sage Grant 0083,85,81,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10084,Drew Jensen 0084,86,64,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10085,Avery Adams 0085,87,47,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10086,Morgan Diaz 0086,88,30,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10087,Jordan Grant 0087,89,94,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10088,Casey Jensen 0088,90,77,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10089,Riley Adams 0089,91,60,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10090,Taylor Diaz 0090,92,43,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10091,Quinn Grant 0091,93,26,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10092,Reese Jensen 0092,94,90,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10093,Cameron Adams 0093,95,73,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10094,Parker Diaz 0094,96,56,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10095,Sage Grant 0095,97,39,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10918,Harborline Logistics,98,74,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10096,Drew Jensen 0096,99,22,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10097,Avery Adams 0097,100,86,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10098,Morgan Diaz 0098,101,69,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10099,Jordan Grant 0099,102,52,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10100,Casey Jensen 0100,103,35,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10101,Riley Adams 0101,104,18,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10102,Taylor Diaz 0102,105,82,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10103,Quinn Grant 0103,106,65,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10104,Reese Jensen 0104,107,48,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10105,Cameron Adams 0105,108,31,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10106,Parker Diaz 0106,109,95,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10107,Sage Grant 0107,110,78,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10108,Drew Jensen 0108,111,61,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10109,Avery Adams 0109,112,44,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10110,Morgan Diaz 0110,113,27,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10111,Jordan Grant 0111,114,91,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10112,Casey Jensen 0112,115,74,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10113,Riley Adams 0113,116,57,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10115,Quinn Grant 0115,117,23,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10116,Reese Jensen 0116,118,87,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10117,Cameron Adams 0117,119,70,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10118,Parker Diaz 0118,120,53,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10119,Sage Grant 0119,121,36,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10120,Drew Jensen 0120,122,19,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10121,Avery Adams 0121,123,83,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10122,Morgan Diaz 0122,124,66,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10123,Jordan Grant 0123,125,49,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10124,Casey Jensen 0124,126,32,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10114,Northstar University,127,47,university,Student sign-ups are building after the fall cycle; use a campus-focused nurture follow-up.
+ACC-10125,Riley Adams 0125,128,96,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10126,Taylor Diaz 0126,129,79,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10127,Quinn Grant 0127,130,62,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10128,Reese Jensen 0128,131,45,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10129,Cameron Adams 0129,132,28,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10130,Parker Diaz 0130,133,92,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10131,Sage Grant 0131,134,75,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10132,Drew Jensen 0132,135,58,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10133,Avery Adams 0133,136,41,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10134,Morgan Diaz 0134,137,24,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10135,Jordan Grant 0135,138,88,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10136,Casey Jensen 0136,139,71,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10137,Riley Adams 0137,140,54,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10138,Taylor Diaz 0138,141,37,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10139,Quinn Grant 0139,142,20,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10140,Reese Jensen 0140,143,84,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10141,Cameron Adams 0141,144,67,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10142,Parker Diaz 0142,145,50,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10143,Sage Grant 0143,146,33,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10144,Drew Jensen 0144,147,97,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10145,Avery Adams 0145,148,80,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10146,Morgan Diaz 0146,149,63,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10147,Jordan Grant 0147,150,46,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10148,Casey Jensen 0148,151,29,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10149,Riley Adams 0149,152,93,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10150,Taylor Diaz 0150,153,76,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10151,Quinn Grant 0151,154,59,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10152,Reese Jensen 0152,155,42,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10153,Cameron Adams 0153,156,25,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10154,Parker Diaz 0154,157,89,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10155,Sage Grant 0155,158,72,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10156,Drew Jensen 0156,159,55,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10157,Avery Adams 0157,160,38,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10158,Morgan Diaz 0158,161,21,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10159,Jordan Grant 0159,162,85,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10160,Casey Jensen 0160,163,68,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10161,Riley Adams 0161,164,51,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10162,Taylor Diaz 0162,165,34,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10163,Quinn Grant 0163,166,98,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10164,Reese Jensen 0164,167,81,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10165,Cameron Adams 0165,168,64,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10166,Parker Diaz 0166,169,47,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10167,Sage Grant 0167,170,30,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10168,Drew Jensen 0168,171,94,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10169,Avery Adams 0169,172,77,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10170,Morgan Diaz 0170,173,60,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10171,Jordan Grant 0171,174,43,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10172,Casey Jensen 0172,175,26,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10173,Riley Adams 0173,176,90,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10174,Taylor Diaz 0174,177,73,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10175,Quinn Grant 0175,178,56,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10176,Reese Jensen 0176,179,39,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10177,Cameron Adams 0177,180,22,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10178,Parker Diaz 0178,181,86,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10179,Sage Grant 0179,182,69,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10180,Drew Jensen 0180,183,52,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10181,Avery Adams 0181,184,35,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10182,Morgan Diaz 0182,185,18,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10183,Jordan Grant 0183,186,82,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10184,Casey Jensen 0184,187,65,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10185,Riley Adams 0185,188,48,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10186,Taylor Diaz 0186,189,31,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10187,Quinn Grant 0187,190,95,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10188,Reese Jensen 0188,191,78,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10189,Cameron Adams 0189,192,61,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10190,Parker Diaz 0190,193,44,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10191,Sage Grant 0191,194,27,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10192,Drew Jensen 0192,195,91,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10193,Avery Adams 0193,196,74,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10194,Morgan Diaz 0194,197,57,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10195,Jordan Grant 0195,198,40,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10196,Casey Jensen 0196,199,23,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10197,Riley Adams 0197,200,87,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10198,Taylor Diaz 0198,201,70,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10199,Quinn Grant 0199,202,53,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10200,Reese Jensen 0200,203,36,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10201,Cameron Adams 0201,204,19,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10202,Parker Diaz 0202,205,83,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10203,Sage Grant 0203,206,66,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10204,Drew Jensen 0204,207,49,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10205,Avery Adams 0205,208,32,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10206,Morgan Diaz 0206,209,96,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10207,Jordan Grant 0207,210,79,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10208,Casey Jensen 0208,211,62,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10209,Riley Adams 0209,212,45,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10210,Taylor Diaz 0210,213,28,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10211,Quinn Grant 0211,214,92,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10212,Reese Jensen 0212,215,75,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10213,Cameron Adams 0213,216,58,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10214,Parker Diaz 0214,217,41,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10215,Sage Grant 0215,218,24,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10216,Drew Jensen 0216,219,88,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10217,Avery Adams 0217,220,71,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10218,Morgan Diaz 0218,221,54,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10219,Jordan Grant 0219,222,37,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10220,Casey Jensen 0220,223,20,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10221,Riley Adams 0221,224,84,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10222,Taylor Diaz 0222,225,67,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10223,Quinn Grant 0223,226,50,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10224,Reese Jensen 0224,227,33,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10225,Cameron Adams 0225,228,97,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10226,Parker Diaz 0226,229,80,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10227,Sage Grant 0227,230,63,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10228,Drew Jensen 0228,231,46,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10229,Avery Adams 0229,232,29,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10230,Morgan Diaz 0230,233,93,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10231,Jordan Grant 0231,234,76,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10232,Casey Jensen 0232,235,59,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10233,Riley Adams 0233,236,42,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10234,Taylor Diaz 0234,237,25,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10235,Quinn Grant 0235,238,89,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10236,Reese Jensen 0236,239,72,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10237,Cameron Adams 0237,240,55,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10238,Parker Diaz 0238,241,38,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10239,Sage Grant 0239,242,21,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10240,Drew Jensen 0240,243,85,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10241,Avery Adams 0241,244,68,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10242,Morgan Diaz 0242,245,51,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10243,Jordan Grant 0243,246,34,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10244,Casey Jensen 0244,247,98,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10245,Riley Adams 0245,248,81,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10246,Taylor Diaz 0246,249,64,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10247,Quinn Grant 0247,250,47,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10248,Reese Jensen 0248,251,30,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10249,Cameron Adams 0249,252,94,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10250,Parker Diaz 0250,253,77,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10251,Sage Grant 0251,254,60,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10252,Drew Jensen 0252,255,43,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10253,Avery Adams 0253,256,26,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10254,Morgan Diaz 0254,257,90,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10255,Jordan Grant 0255,258,73,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10256,Casey Jensen 0256,259,56,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10257,Riley Adams 0257,260,39,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10258,Taylor Diaz 0258,261,22,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10259,Quinn Grant 0259,262,86,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10260,Reese Jensen 0260,263,69,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10261,Cameron Adams 0261,264,52,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10262,Parker Diaz 0262,265,35,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10263,Sage Grant 0263,266,18,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10264,Drew Jensen 0264,267,82,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10265,Avery Adams 0265,268,65,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10266,Morgan Diaz 0266,269,48,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10267,Jordan Grant 0267,270,31,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10268,Casey Jensen 0268,271,95,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10269,Riley Adams 0269,272,78,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10270,Taylor Diaz 0270,273,61,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10271,Quinn Grant 0271,274,44,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10272,Reese Jensen 0272,275,27,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10273,Cameron Adams 0273,276,91,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10274,Parker Diaz 0274,277,74,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10275,Sage Grant 0275,278,57,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10276,Drew Jensen 0276,279,40,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10277,Avery Adams 0277,280,23,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10278,Morgan Diaz 0278,281,87,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10279,Jordan Grant 0279,282,70,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10280,Casey Jensen 0280,283,53,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10281,Riley Adams 0281,284,36,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10282,Taylor Diaz 0282,285,19,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10283,Quinn Grant 0283,286,83,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10284,Reese Jensen 0284,287,66,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10285,Cameron Adams 0285,288,49,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10286,Parker Diaz 0286,289,32,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10287,Sage Grant 0287,290,96,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10288,Drew Jensen 0288,291,79,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10289,Avery Adams 0289,292,62,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10290,Morgan Diaz 0290,293,45,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10291,Jordan Grant 0291,294,28,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10292,Casey Jensen 0292,295,92,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10293,Riley Adams 0293,296,75,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10294,Taylor Diaz 0294,297,58,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10295,Quinn Grant 0295,298,41,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10296,Reese Jensen 0296,299,24,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10297,Cameron Adams 0297,300,88,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10298,Parker Diaz 0298,301,71,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10299,Sage Grant 0299,302,54,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10300,Drew Jensen 0300,303,37,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10301,Avery Adams 0301,304,20,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10302,Morgan Diaz 0302,305,84,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10303,Jordan Grant 0303,306,67,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10304,Casey Jensen 0304,307,50,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10305,Riley Adams 0305,308,33,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10306,Taylor Diaz 0306,309,97,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10307,Quinn Grant 0307,310,80,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10308,Reese Jensen 0308,311,63,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10309,Cameron Adams 0309,312,46,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10310,Parker Diaz 0310,313,29,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10311,Sage Grant 0311,314,93,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10312,Drew Jensen 0312,315,76,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10313,Avery Adams 0313,316,59,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10314,Morgan Diaz 0314,317,42,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10315,Jordan Grant 0315,318,25,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10316,Casey Jensen 0316,319,89,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10317,Riley Adams 0317,320,72,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10318,Taylor Diaz 0318,321,55,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10319,Quinn Grant 0319,322,38,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10320,Reese Jensen 0320,323,21,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10321,Cameron Adams 0321,324,85,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10322,Parker Diaz 0322,325,68,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10323,Sage Grant 0323,326,51,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10324,Drew Jensen 0324,327,34,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10325,Avery Adams 0325,328,98,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10326,Morgan Diaz 0326,329,81,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10327,Jordan Grant 0327,330,64,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10328,Casey Jensen 0328,331,47,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10329,Riley Adams 0329,332,30,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10330,Taylor Diaz 0330,333,94,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10331,Quinn Grant 0331,334,77,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10332,Reese Jensen 0332,335,60,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10333,Cameron Adams 0333,336,43,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10334,Parker Diaz 0334,337,26,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10335,Sage Grant 0335,338,90,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10336,Drew Jensen 0336,339,73,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10337,Avery Adams 0337,340,56,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10338,Morgan Diaz 0338,341,39,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10339,Jordan Grant 0339,342,22,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10340,Casey Jensen 0340,343,86,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10341,Riley Adams 0341,344,69,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10343,Quinn Grant 0343,345,35,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10344,Reese Jensen 0344,346,18,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10345,Cameron Adams 0345,347,82,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10346,Parker Diaz 0346,348,65,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10347,Sage Grant 0347,349,48,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10348,Drew Jensen 0348,350,31,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10349,Avery Adams 0349,351,95,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10350,Morgan Diaz 0350,352,78,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10351,Jordan Grant 0351,353,61,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10352,Casey Jensen 0352,354,44,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10353,Riley Adams 0353,355,27,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10354,Taylor Diaz 0354,356,91,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10355,Quinn Grant 0355,357,74,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10356,Reese Jensen 0356,358,57,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10357,Cameron Adams 0357,359,40,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10358,Parker Diaz 0358,360,23,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10359,Sage Grant 0359,361,87,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10360,Drew Jensen 0360,362,70,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10361,Avery Adams 0361,363,53,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10362,Morgan Diaz 0362,364,36,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10363,Jordan Grant 0363,365,19,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10364,Casey Jensen 0364,366,83,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10365,Riley Adams 0365,367,66,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10366,Taylor Diaz 0366,368,49,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10367,Quinn Grant 0367,369,32,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10368,Reese Jensen 0368,370,96,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10369,Cameron Adams 0369,371,79,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10370,Parker Diaz 0370,372,62,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10371,Sage Grant 0371,373,45,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10372,Drew Jensen 0372,374,28,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10373,Avery Adams 0373,375,92,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10374,Morgan Diaz 0374,376,75,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10375,Jordan Grant 0375,377,58,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10376,Casey Jensen 0376,378,41,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10377,Riley Adams 0377,379,24,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10378,Taylor Diaz 0378,380,88,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10379,Quinn Grant 0379,381,71,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10380,Reese Jensen 0380,382,54,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10381,Cameron Adams 0381,383,37,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10382,Parker Diaz 0382,384,20,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10383,Sage Grant 0383,385,84,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10384,Drew Jensen 0384,386,67,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10385,Avery Adams 0385,387,50,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10386,Morgan Diaz 0386,388,33,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10387,Jordan Grant 0387,389,97,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10388,Casey Jensen 0388,390,80,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10389,Riley Adams 0389,391,63,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10390,Taylor Diaz 0390,392,46,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10391,Quinn Grant 0391,393,29,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10392,Reese Jensen 0392,394,93,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10393,Cameron Adams 0393,395,76,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10394,Parker Diaz 0394,396,59,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10395,Sage Grant 0395,397,42,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10396,Drew Jensen 0396,398,25,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10397,Avery Adams 0397,399,89,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10398,Morgan Diaz 0398,400,72,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10399,Jordan Grant 0399,401,55,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10400,Casey Jensen 0400,402,38,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10401,Riley Adams 0401,403,21,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10402,Taylor Diaz 0402,404,85,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10403,Quinn Grant 0403,405,68,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10404,Reese Jensen 0404,406,51,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10405,Cameron Adams 0405,407,34,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10406,Parker Diaz 0406,408,98,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10407,Sage Grant 0407,409,81,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10408,Drew Jensen 0408,410,64,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10409,Avery Adams 0409,411,47,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10410,Morgan Diaz 0410,412,30,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10411,Jordan Grant 0411,413,94,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10412,Casey Jensen 0412,414,77,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10413,Riley Adams 0413,415,60,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10414,Taylor Diaz 0414,416,43,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10415,Quinn Grant 0415,417,26,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10416,Reese Jensen 0416,418,90,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10417,Cameron Adams 0417,419,73,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10418,Parker Diaz 0418,420,56,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10419,Sage Grant 0419,421,39,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10420,Drew Jensen 0420,422,22,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10421,Avery Adams 0421,423,86,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10422,Morgan Diaz 0422,424,69,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10423,Jordan Grant 0423,425,52,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10424,Casey Jensen 0424,426,35,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10425,Riley Adams 0425,427,18,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10426,Taylor Diaz 0426,428,82,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10427,Quinn Grant 0427,429,65,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10428,Reese Jensen 0428,430,48,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10429,Cameron Adams 0429,431,31,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10771,Pinecrest K12 Network,432,35,k12_school,Student sign-ups are present but need a slower school-year nurture motion.
+ACC-10430,Parker Diaz 0430,433,95,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10431,Sage Grant 0431,434,78,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10432,Drew Jensen 0432,435,61,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10433,Avery Adams 0433,436,44,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10434,Morgan Diaz 0434,437,27,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10435,Jordan Grant 0435,438,91,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10436,Casey Jensen 0436,439,74,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10437,Riley Adams 0437,440,57,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10438,Taylor Diaz 0438,441,40,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10439,Quinn Grant 0439,442,23,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10440,Reese Jensen 0440,443,87,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10441,Cameron Adams 0441,444,70,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10442,Parker Diaz 0442,445,53,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10443,Sage Grant 0443,446,36,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10444,Drew Jensen 0444,447,19,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10445,Avery Adams 0445,448,83,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10446,Morgan Diaz 0446,449,66,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10447,Jordan Grant 0447,450,49,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10448,Casey Jensen 0448,451,32,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10449,Riley Adams 0449,452,96,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10450,Taylor Diaz 0450,453,79,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10451,Quinn Grant 0451,454,62,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10452,Reese Jensen 0452,455,45,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10453,Cameron Adams 0453,456,28,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10454,Parker Diaz 0454,457,92,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10455,Sage Grant 0455,458,75,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10456,Drew Jensen 0456,459,58,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10457,Avery Adams 0457,460,41,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10458,Morgan Diaz 0458,461,24,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10459,Jordan Grant 0459,462,88,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10460,Casey Jensen 0460,463,71,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10461,Riley Adams 0461,464,54,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10462,Taylor Diaz 0462,465,37,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10463,Quinn Grant 0463,466,20,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10464,Reese Jensen 0464,467,84,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10465,Cameron Adams 0465,468,67,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10466,Parker Diaz 0466,469,50,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10467,Sage Grant 0467,470,33,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10468,Drew Jensen 0468,471,97,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10469,Avery Adams 0469,472,80,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10470,Morgan Diaz 0470,473,63,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10471,Jordan Grant 0471,474,46,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10472,Casey Jensen 0472,475,29,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10473,Riley Adams 0473,476,93,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10474,Taylor Diaz 0474,477,76,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10475,Quinn Grant 0475,478,59,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10476,Reese Jensen 0476,479,42,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10477,Cameron Adams 0477,480,25,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10478,Parker Diaz 0478,481,89,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10479,Sage Grant 0479,482,72,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10480,Drew Jensen 0480,483,55,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10481,Avery Adams 0481,484,38,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10482,Morgan Diaz 0482,485,21,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10483,Jordan Grant 0483,486,85,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10484,Casey Jensen 0484,487,68,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10485,Riley Adams 0485,488,51,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10486,Taylor Diaz 0486,489,34,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10487,Quinn Grant 0487,490,98,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10488,Reese Jensen 0488,491,81,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10489,Cameron Adams 0489,492,64,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10490,Parker Diaz 0490,493,47,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10491,Sage Grant 0491,494,30,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10492,Drew Jensen 0492,495,94,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10493,Avery Adams 0493,496,77,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10494,Morgan Diaz 0494,497,60,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10495,Jordan Grant 0495,498,43,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10496,Casey Jensen 0496,499,26,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10497,Riley Adams 0497,500,90,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10498,Taylor Diaz 0498,501,73,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10499,Quinn Grant 0499,502,56,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10500,Reese Jensen 0500,503,39,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10501,Cameron Adams 0501,504,22,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10502,Parker Diaz 0502,505,86,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10503,Sage Grant 0503,506,69,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10504,Drew Jensen 0504,507,52,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10505,Avery Adams 0505,508,35,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10506,Morgan Diaz 0506,509,18,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10507,Jordan Grant 0507,510,82,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10508,Casey Jensen 0508,511,65,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10509,Riley Adams 0509,512,48,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10510,Taylor Diaz 0510,513,31,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10511,Quinn Grant 0511,514,95,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10512,Reese Jensen 0512,515,78,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10513,Cameron Adams 0513,516,61,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10514,Parker Diaz 0514,517,44,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10515,Sage Grant 0515,518,27,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10516,Drew Jensen 0516,519,91,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10517,Avery Adams 0517,520,74,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10518,Morgan Diaz 0518,521,57,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10519,Jordan Grant 0519,522,40,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10520,Casey Jensen 0520,523,23,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10521,Riley Adams 0521,524,87,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10522,Taylor Diaz 0522,525,70,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10523,Quinn Grant 0523,526,53,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10524,Reese Jensen 0524,527,36,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10525,Cameron Adams 0525,528,19,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10526,Parker Diaz 0526,529,83,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10527,Sage Grant 0527,530,66,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10528,Drew Jensen 0528,531,49,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10529,Avery Adams 0529,532,32,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10530,Morgan Diaz 0530,533,96,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10531,Jordan Grant 0531,534,79,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10532,Casey Jensen 0532,535,62,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10533,Riley Adams 0533,536,45,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10534,Taylor Diaz 0534,537,28,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10535,Quinn Grant 0535,538,92,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10536,Reese Jensen 0536,539,75,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10537,Cameron Adams 0537,540,58,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10538,Parker Diaz 0538,541,41,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10539,Sage Grant 0539,542,24,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10540,Drew Jensen 0540,543,88,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10541,Avery Adams 0541,544,71,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10542,Morgan Diaz 0542,545,54,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10543,Jordan Grant 0543,546,37,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10544,Casey Jensen 0544,547,20,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10545,Riley Adams 0545,548,84,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10546,Taylor Diaz 0546,549,67,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10547,Quinn Grant 0547,550,50,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10548,Reese Jensen 0548,551,33,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10549,Cameron Adams 0549,552,97,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10550,Parker Diaz 0550,553,80,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10551,Sage Grant 0551,554,63,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10552,Drew Jensen 0552,555,46,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10553,Avery Adams 0553,556,29,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10554,Morgan Diaz 0554,557,93,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10555,Jordan Grant 0555,558,76,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10556,Casey Jensen 0556,559,59,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10557,Riley Adams 0557,560,42,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10558,Taylor Diaz 0558,561,25,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10559,Quinn Grant 0559,562,89,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10560,Reese Jensen 0560,563,72,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10561,Cameron Adams 0561,564,55,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10562,Parker Diaz 0562,565,38,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10563,Sage Grant 0563,566,21,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10564,Drew Jensen 0564,567,85,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10565,Avery Adams 0565,568,68,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10566,Morgan Diaz 0566,569,51,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10567,Jordan Grant 0567,570,34,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10568,Casey Jensen 0568,571,98,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10569,Riley Adams 0569,572,81,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10570,Taylor Diaz 0570,573,64,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10571,Quinn Grant 0571,574,47,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10572,Reese Jensen 0572,575,30,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10573,Cameron Adams 0573,576,94,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10574,Parker Diaz 0574,577,77,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10575,Sage Grant 0575,578,60,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10576,Drew Jensen 0576,579,43,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10577,Avery Adams 0577,580,26,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10578,Morgan Diaz 0578,581,90,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10579,Jordan Grant 0579,582,73,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10580,Casey Jensen 0580,583,56,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10581,Riley Adams 0581,584,39,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10582,Taylor Diaz 0582,585,22,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10583,Quinn Grant 0583,586,86,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10584,Reese Jensen 0584,587,69,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10585,Cameron Adams 0585,588,52,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10586,Parker Diaz 0586,589,35,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10588,Drew Jensen 0588,590,82,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10589,Avery Adams 0589,591,65,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10590,Morgan Diaz 0590,592,48,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10591,Jordan Grant 0591,593,31,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10592,Casey Jensen 0592,594,95,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10593,Riley Adams 0593,595,78,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10594,Taylor Diaz 0594,596,61,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10595,Quinn Grant 0595,597,44,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10596,Reese Jensen 0596,598,27,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10597,Cameron Adams 0597,599,91,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10598,Parker Diaz 0598,600,74,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10599,Sage Grant 0599,601,57,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10600,Drew Jensen 0600,602,40,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10601,Avery Adams 0601,603,23,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10602,Morgan Diaz 0602,604,87,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10603,Jordan Grant 0603,605,70,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10604,Casey Jensen 0604,606,53,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10605,Riley Adams 0605,607,36,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10606,Taylor Diaz 0606,608,19,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10607,Quinn Grant 0607,609,83,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10608,Reese Jensen 0608,610,66,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10609,Cameron Adams 0609,611,49,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10610,Parker Diaz 0610,612,32,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10611,Sage Grant 0611,613,96,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10612,Drew Jensen 0612,614,79,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10613,Avery Adams 0613,615,62,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10614,Morgan Diaz 0614,616,45,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10615,Jordan Grant 0615,617,28,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10616,Casey Jensen 0616,618,92,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10617,Riley Adams 0617,619,75,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10618,Taylor Diaz 0618,620,58,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10619,Quinn Grant 0619,621,41,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10620,Reese Jensen 0620,622,24,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10621,Cameron Adams 0621,623,88,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10622,Parker Diaz 0622,624,71,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10623,Sage Grant 0623,625,54,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10624,Drew Jensen 0624,626,37,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10625,Avery Adams 0625,627,20,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10626,Morgan Diaz 0626,628,84,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10627,Jordan Grant 0627,629,67,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10628,Casey Jensen 0628,630,50,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10629,Riley Adams 0629,631,33,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10630,Taylor Diaz 0630,632,97,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10631,Quinn Grant 0631,633,80,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10632,Reese Jensen 0632,634,63,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10633,Cameron Adams 0633,635,46,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10634,Parker Diaz 0634,636,29,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10635,Sage Grant 0635,637,93,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10636,Drew Jensen 0636,638,76,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10637,Avery Adams 0637,639,59,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10638,Morgan Diaz 0638,640,42,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10639,Jordan Grant 0639,641,25,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10640,Casey Jensen 0640,642,89,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10641,Riley Adams 0641,643,72,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10642,Taylor Diaz 0642,644,55,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10643,Quinn Grant 0643,645,38,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10644,Reese Jensen 0644,646,21,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10645,Cameron Adams 0645,647,85,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10646,Parker Diaz 0646,648,68,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10647,Sage Grant 0647,649,51,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10648,Drew Jensen 0648,650,34,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10649,Avery Adams 0649,651,98,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10650,Morgan Diaz 0650,652,81,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10651,Jordan Grant 0651,653,64,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10652,Casey Jensen 0652,654,47,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10653,Riley Adams 0653,655,30,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10654,Taylor Diaz 0654,656,94,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10655,Quinn Grant 0655,657,77,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10656,Reese Jensen 0656,658,60,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10657,Cameron Adams 0657,659,43,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10658,Parker Diaz 0658,660,26,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10659,Sage Grant 0659,661,90,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10660,Drew Jensen 0660,662,73,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10661,Avery Adams 0661,663,56,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10662,Morgan Diaz 0662,664,39,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10663,Jordan Grant 0663,665,22,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10664,Casey Jensen 0664,666,86,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10665,Riley Adams 0665,667,69,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10666,Taylor Diaz 0666,668,52,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10667,Quinn Grant 0667,669,35,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10668,Reese Jensen 0668,670,18,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10669,Cameron Adams 0669,671,82,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10670,Parker Diaz 0670,672,65,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10671,Sage Grant 0671,673,48,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10672,Drew Jensen 0672,674,31,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10673,Avery Adams 0673,675,95,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10674,Morgan Diaz 0674,676,78,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10675,Jordan Grant 0675,677,61,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10676,Casey Jensen 0676,678,44,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10677,Riley Adams 0677,679,27,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10678,Taylor Diaz 0678,680,91,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10679,Quinn Grant 0679,681,74,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10680,Reese Jensen 0680,682,57,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10681,Cameron Adams 0681,683,40,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10682,Parker Diaz 0682,684,23,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10683,Sage Grant 0683,685,87,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10684,Drew Jensen 0684,686,70,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10685,Avery Adams 0685,687,53,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10686,Morgan Diaz 0686,688,36,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10687,Jordan Grant 0687,689,19,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10688,Casey Jensen 0688,690,83,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10689,Riley Adams 0689,691,66,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10690,Taylor Diaz 0690,692,49,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10691,Quinn Grant 0691,693,32,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10692,Reese Jensen 0692,694,96,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10693,Cameron Adams 0693,695,79,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10694,Parker Diaz 0694,696,62,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10695,Sage Grant 0695,697,45,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10696,Drew Jensen 0696,698,28,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10697,Avery Adams 0697,699,92,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10698,Morgan Diaz 0698,700,75,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10699,Jordan Grant 0699,701,58,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10700,Casey Jensen 0700,702,41,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10701,Riley Adams 0701,703,24,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10702,Taylor Diaz 0702,704,88,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10703,Quinn Grant 0703,705,71,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10704,Reese Jensen 0704,706,54,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10705,Cameron Adams 0705,707,37,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10706,Parker Diaz 0706,708,20,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10707,Sage Grant 0707,709,84,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10708,Drew Jensen 0708,710,67,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10709,Avery Adams 0709,711,50,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10710,Morgan Diaz 0710,712,33,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10711,Jordan Grant 0711,713,97,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10712,Casey Jensen 0712,714,80,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10713,Riley Adams 0713,715,63,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10714,Taylor Diaz 0714,716,46,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10715,Quinn Grant 0715,717,29,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10716,Reese Jensen 0716,718,93,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10717,Cameron Adams 0717,719,76,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10718,Parker Diaz 0718,720,59,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10719,Sage Grant 0719,721,42,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10720,Drew Jensen 0720,722,25,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10721,Avery Adams 0721,723,89,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10722,Morgan Diaz 0722,724,72,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10723,Jordan Grant 0723,725,55,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10724,Casey Jensen 0724,726,38,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10725,Riley Adams 0725,727,21,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10726,Taylor Diaz 0726,728,85,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10727,Quinn Grant 0727,729,68,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10728,Reese Jensen 0728,730,51,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10729,Cameron Adams 0729,731,34,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10730,Parker Diaz 0730,732,98,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10731,Sage Grant 0731,733,81,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10732,Drew Jensen 0732,734,64,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10733,Avery Adams 0733,735,47,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10734,Morgan Diaz 0734,736,30,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10735,Jordan Grant 0735,737,94,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10736,Casey Jensen 0736,738,77,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10737,Riley Adams 0737,739,60,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10738,Taylor Diaz 0738,740,43,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10739,Quinn Grant 0739,741,26,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10740,Reese Jensen 0740,742,90,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10741,Cameron Adams 0741,743,73,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10742,Parker Diaz 0742,744,56,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10743,Sage Grant 0743,745,39,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10744,Drew Jensen 0744,746,22,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10745,Avery Adams 0745,747,86,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10746,Morgan Diaz 0746,748,69,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10747,Jordan Grant 0747,749,52,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10748,Casey Jensen 0748,750,35,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10749,Riley Adams 0749,751,18,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10750,Taylor Diaz 0750,752,82,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10751,Quinn Grant 0751,753,65,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10752,Reese Jensen 0752,754,48,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10753,Cameron Adams 0753,755,31,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10754,Parker Diaz 0754,756,95,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10755,Sage Grant 0755,757,78,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10756,Drew Jensen 0756,758,61,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10757,Avery Adams 0757,759,44,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10758,Morgan Diaz 0758,760,27,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10759,Jordan Grant 0759,761,91,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10760,Casey Jensen 0760,762,74,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10761,Riley Adams 0761,763,57,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10762,Taylor Diaz 0762,764,40,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10763,Quinn Grant 0763,765,23,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10764,Reese Jensen 0764,766,87,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10765,Cameron Adams 0765,767,70,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10766,Parker Diaz 0766,768,53,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10767,Sage Grant 0767,769,36,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10768,Drew Jensen 0768,770,19,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10769,Avery Adams 0769,771,83,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10770,Morgan Diaz 0770,772,66,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10772,Casey Jensen 0772,773,32,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10773,Riley Adams 0773,774,96,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10774,Taylor Diaz 0774,775,79,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10775,Quinn Grant 0775,776,62,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10776,Reese Jensen 0776,777,45,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10777,Cameron Adams 0777,778,28,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10778,Parker Diaz 0778,779,92,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10779,Sage Grant 0779,780,75,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10780,Drew Jensen 0780,781,58,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10781,Avery Adams 0781,782,41,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10782,Morgan Diaz 0782,783,24,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10783,Jordan Grant 0783,784,88,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10784,Casey Jensen 0784,785,71,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10785,Riley Adams 0785,786,54,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10786,Taylor Diaz 0786,787,37,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10787,Quinn Grant 0787,788,20,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10788,Reese Jensen 0788,789,84,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10789,Cameron Adams 0789,790,67,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10790,Parker Diaz 0790,791,50,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10791,Sage Grant 0791,792,33,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10792,Drew Jensen 0792,793,97,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10793,Avery Adams 0793,794,80,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10794,Morgan Diaz 0794,795,63,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10795,Jordan Grant 0795,796,46,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10796,Casey Jensen 0796,797,29,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10797,Riley Adams 0797,798,93,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10798,Taylor Diaz 0798,799,76,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10799,Quinn Grant 0799,800,59,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10800,Reese Jensen 0800,801,42,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10801,Cameron Adams 0801,802,25,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10802,Parker Diaz 0802,803,89,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10803,Sage Grant 0803,804,72,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10804,Drew Jensen 0804,805,55,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10805,Avery Adams 0805,806,38,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10806,Morgan Diaz 0806,807,21,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10807,Jordan Grant 0807,808,85,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10808,Casey Jensen 0808,809,68,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10809,Riley Adams 0809,810,51,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10810,Taylor Diaz 0810,811,34,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10811,Quinn Grant 0811,812,98,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10812,Reese Jensen 0812,813,81,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10813,Cameron Adams 0813,814,64,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10814,Parker Diaz 0814,815,47,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10815,Sage Grant 0815,816,30,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10816,Drew Jensen 0816,817,94,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10817,Avery Adams 0817,818,77,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10818,Morgan Diaz 0818,819,60,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10819,Jordan Grant 0819,820,43,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10820,Casey Jensen 0820,821,26,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10821,Riley Adams 0821,822,90,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10822,Taylor Diaz 0822,823,73,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10823,Quinn Grant 0823,824,56,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10824,Reese Jensen 0824,825,39,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10825,Cameron Adams 0825,826,22,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10826,Parker Diaz 0826,827,86,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10827,Sage Grant 0827,828,69,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10828,Drew Jensen 0828,829,52,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10829,Avery Adams 0829,830,35,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10830,Morgan Diaz 0830,831,18,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10831,Jordan Grant 0831,832,82,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10832,Casey Jensen 0832,833,65,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10833,Riley Adams 0833,834,48,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10834,Taylor Diaz 0834,835,31,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10835,Quinn Grant 0835,836,95,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10836,Reese Jensen 0836,837,78,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10837,Cameron Adams 0837,838,61,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10838,Parker Diaz 0838,839,44,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10839,Sage Grant 0839,840,27,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10840,Drew Jensen 0840,841,91,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10841,Avery Adams 0841,842,74,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10842,Morgan Diaz 0842,843,57,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10843,Jordan Grant 0843,844,40,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10844,Casey Jensen 0844,845,23,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10845,Riley Adams 0845,846,87,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10846,Taylor Diaz 0846,847,70,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10847,Quinn Grant 0847,848,53,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10848,Reese Jensen 0848,849,36,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10849,Cameron Adams 0849,850,19,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10850,Parker Diaz 0850,851,83,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10851,Sage Grant 0851,852,66,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10852,Drew Jensen 0852,853,49,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10853,Avery Adams 0853,854,32,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10854,Morgan Diaz 0854,855,96,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10855,Jordan Grant 0855,856,79,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10856,Casey Jensen 0856,857,62,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10857,Riley Adams 0857,858,45,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10858,Taylor Diaz 0858,859,28,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10859,Quinn Grant 0859,860,92,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10860,Reese Jensen 0860,861,75,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10861,Cameron Adams 0861,862,58,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10862,Parker Diaz 0862,863,41,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10863,Sage Grant 0863,864,24,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10864,Drew Jensen 0864,865,88,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10865,Avery Adams 0865,866,71,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10866,Morgan Diaz 0866,867,54,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10867,Jordan Grant 0867,868,37,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10868,Casey Jensen 0868,869,20,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10869,Riley Adams 0869,870,84,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10870,Taylor Diaz 0870,871,67,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10871,Quinn Grant 0871,872,50,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10872,Reese Jensen 0872,873,33,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10873,Cameron Adams 0873,874,97,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10874,Parker Diaz 0874,875,80,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10875,Sage Grant 0875,876,63,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10876,Drew Jensen 0876,877,46,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10877,Avery Adams 0877,878,29,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10878,Morgan Diaz 0878,879,93,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10879,Jordan Grant 0879,880,76,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10880,Casey Jensen 0880,881,59,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10881,Riley Adams 0881,882,42,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10882,Taylor Diaz 0882,883,25,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10883,Quinn Grant 0883,884,89,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10884,Reese Jensen 0884,885,72,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10885,Cameron Adams 0885,886,55,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10886,Parker Diaz 0886,887,38,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10887,Sage Grant 0887,888,21,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10888,Drew Jensen 0888,889,85,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10889,Avery Adams 0889,890,68,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10890,Morgan Diaz 0890,891,51,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10891,Jordan Grant 0891,892,34,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10892,Casey Jensen 0892,893,98,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10893,Riley Adams 0893,894,81,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10894,Taylor Diaz 0894,895,64,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10895,Quinn Grant 0895,896,47,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10896,Reese Jensen 0896,897,30,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10897,Cameron Adams 0897,898,94,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10898,Parker Diaz 0898,899,77,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10899,Sage Grant 0899,900,60,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10900,Drew Jensen 0900,901,43,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10901,Avery Adams 0901,902,26,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10902,Morgan Diaz 0902,903,90,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10903,Jordan Grant 0903,904,73,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10904,Casey Jensen 0904,905,56,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10905,Riley Adams 0905,906,39,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10906,Taylor Diaz 0906,907,22,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10907,Quinn Grant 0907,908,86,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10908,Reese Jensen 0908,909,69,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10909,Cameron Adams 0909,910,52,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10910,Parker Diaz 0910,911,35,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10911,Sage Grant 0911,912,18,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10912,Drew Jensen 0912,913,82,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10913,Avery Adams 0913,914,65,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10914,Morgan Diaz 0914,915,48,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10915,Jordan Grant 0915,916,31,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10916,Casey Jensen 0916,917,95,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10917,Riley Adams 0917,918,78,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10919,Quinn Grant 0919,919,44,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10920,Reese Jensen 0920,920,27,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10921,Cameron Adams 0921,921,91,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10922,Parker Diaz 0922,922,74,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10923,Sage Grant 0923,923,57,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10924,Drew Jensen 0924,924,40,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10925,Avery Adams 0925,925,23,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10926,Morgan Diaz 0926,926,87,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10927,Jordan Grant 0927,927,70,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10928,Casey Jensen 0928,928,53,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10929,Riley Adams 0929,929,36,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10930,Taylor Diaz 0930,930,19,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10931,Quinn Grant 0931,931,83,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10932,Reese Jensen 0932,932,66,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10933,Cameron Adams 0933,933,49,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10934,Parker Diaz 0934,934,32,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10935,Sage Grant 0935,935,96,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10936,Drew Jensen 0936,936,79,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10937,Avery Adams 0937,937,62,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10938,Morgan Diaz 0938,938,45,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10939,Jordan Grant 0939,939,28,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10940,Casey Jensen 0940,940,92,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10941,Riley Adams 0941,941,75,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10942,Taylor Diaz 0942,942,58,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10943,Quinn Grant 0943,943,41,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10944,Reese Jensen 0944,944,24,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10945,Cameron Adams 0945,945,88,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10946,Parker Diaz 0946,946,71,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10947,Sage Grant 0947,947,54,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10948,Drew Jensen 0948,948,37,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10949,Avery Adams 0949,949,20,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10950,Morgan Diaz 0950,950,84,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10951,Jordan Grant 0951,951,67,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10952,Casey Jensen 0952,952,50,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10953,Riley Adams 0953,953,33,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10954,Taylor Diaz 0954,954,97,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10955,Quinn Grant 0955,955,80,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10956,Reese Jensen 0956,956,63,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10957,Cameron Adams 0957,957,46,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10958,Parker Diaz 0958,958,29,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10959,Sage Grant 0959,959,93,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10960,Drew Jensen 0960,960,76,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10961,Avery Adams 0961,961,59,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10962,Morgan Diaz 0962,962,42,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10963,Jordan Grant 0963,963,25,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10964,Casey Jensen 0964,964,89,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10965,Riley Adams 0965,965,72,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10966,Taylor Diaz 0966,966,55,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10967,Quinn Grant 0967,967,38,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10968,Reese Jensen 0968,968,21,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10969,Cameron Adams 0969,969,85,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10970,Parker Diaz 0970,970,68,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10971,Sage Grant 0971,971,51,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10972,Drew Jensen 0972,972,34,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10973,Avery Adams 0973,973,98,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10974,Morgan Diaz 0974,974,81,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10975,Jordan Grant 0975,975,64,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10976,Casey Jensen 0976,976,47,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10977,Riley Adams 0977,977,30,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10978,Taylor Diaz 0978,978,94,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10979,Quinn Grant 0979,979,77,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10980,Reese Jensen 0980,980,60,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10981,Cameron Adams 0981,981,43,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10982,Parker Diaz 0982,982,26,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10983,Sage Grant 0983,983,90,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10984,Drew Jensen 0984,984,73,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10985,Avery Adams 0985,985,56,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10986,Morgan Diaz 0986,986,39,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10987,Jordan Grant 0987,987,22,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10988,Casey Jensen 0988,988,86,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10989,Riley Adams 0989,989,69,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10990,Taylor Diaz 0990,990,52,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10991,Quinn Grant 0991,991,35,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-10992,Reese Jensen 0992,992,18,media,The account has a current project signal and a focused reason to reconnect.
+ACC-10993,Cameron Adams 0993,993,82,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-10994,Parker Diaz 0994,994,65,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-10995,Sage Grant 0995,995,48,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-10996,Drew Jensen 0996,996,31,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-10997,Avery Adams 0997,997,95,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-10998,Morgan Diaz 0998,998,78,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-10999,Jordan Grant 0999,999,61,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11000,Casey Jensen 1000,1000,44,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11001,Riley Adams 1001,1001,27,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11002,Taylor Diaz 1002,1002,91,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11003,Quinn Grant 1003,1003,74,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11004,Reese Jensen 1004,1004,57,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11005,Cameron Adams 1005,1005,40,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11006,Parker Diaz 1006,1006,23,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11007,Sage Grant 1007,1007,87,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11008,Drew Jensen 1008,1008,70,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11009,Avery Adams 1009,1009,53,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11010,Morgan Diaz 1010,1010,36,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11011,Jordan Grant 1011,1011,19,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11012,Casey Jensen 1012,1012,83,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11013,Riley Adams 1013,1013,66,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11014,Taylor Diaz 1014,1014,49,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11015,Quinn Grant 1015,1015,32,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11016,Reese Jensen 1016,1016,96,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11017,Cameron Adams 1017,1017,79,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11018,Parker Diaz 1018,1018,62,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11019,Sage Grant 1019,1019,45,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11020,Drew Jensen 1020,1020,28,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11021,Avery Adams 1021,1021,92,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11022,Morgan Diaz 1022,1022,75,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11023,Jordan Grant 1023,1023,58,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11024,Casey Jensen 1024,1024,41,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11025,Riley Adams 1025,1025,24,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11026,Taylor Diaz 1026,1026,88,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11027,Quinn Grant 1027,1027,71,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11028,Reese Jensen 1028,1028,54,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11029,Cameron Adams 1029,1029,37,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11030,Parker Diaz 1030,1030,20,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11031,Sage Grant 1031,1031,84,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11032,Drew Jensen 1032,1032,67,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11033,Avery Adams 1033,1033,50,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11034,Morgan Diaz 1034,1034,33,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11035,Jordan Grant 1035,1035,97,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11036,Casey Jensen 1036,1036,80,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11037,Riley Adams 1037,1037,63,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11038,Taylor Diaz 1038,1038,46,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11039,Quinn Grant 1039,1039,29,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11040,Reese Jensen 1040,1040,93,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11041,Cameron Adams 1041,1041,76,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11042,Parker Diaz 1042,1042,59,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11043,Sage Grant 1043,1043,42,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11044,Drew Jensen 1044,1044,25,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11045,Avery Adams 1045,1045,89,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11046,Morgan Diaz 1046,1046,72,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11047,Jordan Grant 1047,1047,55,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11048,Casey Jensen 1048,1048,38,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11049,Riley Adams 1049,1049,21,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11050,Taylor Diaz 1050,1050,85,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11051,Quinn Grant 1051,1051,68,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11052,Reese Jensen 1052,1052,51,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11053,Cameron Adams 1053,1053,34,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11054,Parker Diaz 1054,1054,98,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11055,Sage Grant 1055,1055,81,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11056,Drew Jensen 1056,1056,64,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11057,Avery Adams 1057,1057,47,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11058,Morgan Diaz 1058,1058,30,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11059,Jordan Grant 1059,1059,94,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11060,Casey Jensen 1060,1060,77,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11061,Riley Adams 1061,1061,60,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11062,Taylor Diaz 1062,1062,43,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11063,Quinn Grant 1063,1063,26,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11064,Reese Jensen 1064,1064,90,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11065,Cameron Adams 1065,1065,73,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11066,Parker Diaz 1066,1066,56,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11067,Sage Grant 1067,1067,39,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11068,Drew Jensen 1068,1068,22,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11069,Avery Adams 1069,1069,86,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11070,Morgan Diaz 1070,1070,69,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11071,Jordan Grant 1071,1071,52,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11072,Casey Jensen 1072,1072,35,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11073,Riley Adams 1073,1073,18,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11074,Taylor Diaz 1074,1074,82,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11075,Quinn Grant 1075,1075,65,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11076,Reese Jensen 1076,1076,48,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11077,Cameron Adams 1077,1077,31,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11078,Parker Diaz 1078,1078,95,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11079,Sage Grant 1079,1079,78,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11080,Drew Jensen 1080,1080,61,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11081,Avery Adams 1081,1081,44,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11082,Morgan Diaz 1082,1082,27,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11083,Jordan Grant 1083,1083,91,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11084,Casey Jensen 1084,1084,74,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11085,Riley Adams 1085,1085,57,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11086,Taylor Diaz 1086,1086,40,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11087,Quinn Grant 1087,1087,23,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11088,Reese Jensen 1088,1088,87,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11089,Cameron Adams 1089,1089,70,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11090,Parker Diaz 1090,1090,53,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11091,Sage Grant 1091,1091,36,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11092,Drew Jensen 1092,1092,19,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11093,Avery Adams 1093,1093,83,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11094,Morgan Diaz 1094,1094,66,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11095,Jordan Grant 1095,1095,49,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11096,Casey Jensen 1096,1096,32,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11097,Riley Adams 1097,1097,96,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11098,Taylor Diaz 1098,1098,79,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11099,Quinn Grant 1099,1099,62,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11100,Reese Jensen 1100,1100,45,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11101,Cameron Adams 1101,1101,28,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11102,Parker Diaz 1102,1102,92,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11103,Sage Grant 1103,1103,75,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11104,Drew Jensen 1104,1104,58,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11105,Avery Adams 1105,1105,41,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11106,Morgan Diaz 1106,1106,24,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11107,Jordan Grant 1107,1107,88,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11108,Casey Jensen 1108,1108,71,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11109,Riley Adams 1109,1109,54,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11110,Taylor Diaz 1110,1110,37,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11111,Quinn Grant 1111,1111,20,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11112,Reese Jensen 1112,1112,84,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11113,Cameron Adams 1113,1113,67,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11114,Parker Diaz 1114,1114,50,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11115,Sage Grant 1115,1115,33,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11116,Drew Jensen 1116,1116,97,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11117,Avery Adams 1117,1117,80,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11118,Morgan Diaz 1118,1118,63,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11119,Jordan Grant 1119,1119,46,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11120,Casey Jensen 1120,1120,29,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11121,Riley Adams 1121,1121,93,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11122,Taylor Diaz 1122,1122,76,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11123,Quinn Grant 1123,1123,59,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11124,Reese Jensen 1124,1124,42,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11125,Cameron Adams 1125,1125,25,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11126,Parker Diaz 1126,1126,89,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11127,Sage Grant 1127,1127,72,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11128,Drew Jensen 1128,1128,55,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11129,Avery Adams 1129,1129,38,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11130,Morgan Diaz 1130,1130,21,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11131,Jordan Grant 1131,1131,85,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11132,Casey Jensen 1132,1132,68,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11133,Riley Adams 1133,1133,51,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11134,Taylor Diaz 1134,1134,34,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11135,Quinn Grant 1135,1135,98,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11136,Reese Jensen 1136,1136,81,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11137,Cameron Adams 1137,1137,64,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11138,Parker Diaz 1138,1138,47,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11139,Sage Grant 1139,1139,30,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11140,Drew Jensen 1140,1140,94,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11141,Avery Adams 1141,1141,77,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11142,Morgan Diaz 1142,1142,60,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11143,Jordan Grant 1143,1143,43,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11144,Casey Jensen 1144,1144,26,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11145,Riley Adams 1145,1145,90,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11146,Taylor Diaz 1146,1146,73,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11147,Quinn Grant 1147,1147,56,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11148,Reese Jensen 1148,1148,39,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11149,Cameron Adams 1149,1149,22,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11150,Parker Diaz 1150,1150,86,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11151,Sage Grant 1151,1151,69,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11152,Drew Jensen 1152,1152,52,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11153,Avery Adams 1153,1153,35,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11154,Morgan Diaz 1154,1154,18,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11155,Jordan Grant 1155,1155,82,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11156,Casey Jensen 1156,1156,65,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11157,Riley Adams 1157,1157,48,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11158,Taylor Diaz 1158,1158,31,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11159,Quinn Grant 1159,1159,95,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11160,Reese Jensen 1160,1160,78,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11161,Cameron Adams 1161,1161,61,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11162,Parker Diaz 1162,1162,44,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11163,Sage Grant 1163,1163,27,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11164,Drew Jensen 1164,1164,91,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11165,Avery Adams 1165,1165,74,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11166,Morgan Diaz 1166,1166,57,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11167,Jordan Grant 1167,1167,40,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11168,Casey Jensen 1168,1168,23,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11169,Riley Adams 1169,1169,87,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11170,Taylor Diaz 1170,1170,70,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11171,Quinn Grant 1171,1171,53,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11172,Reese Jensen 1172,1172,36,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11173,Cameron Adams 1173,1173,19,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11174,Parker Diaz 1174,1174,83,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11175,Sage Grant 1175,1175,66,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11176,Drew Jensen 1176,1176,49,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11177,Avery Adams 1177,1177,32,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11178,Morgan Diaz 1178,1178,96,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11179,Jordan Grant 1179,1179,79,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11180,Casey Jensen 1180,1180,62,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11181,Riley Adams 1181,1181,45,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11182,Taylor Diaz 1182,1182,28,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11183,Quinn Grant 1183,1183,92,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11184,Reese Jensen 1184,1184,75,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11185,Cameron Adams 1185,1185,58,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11186,Parker Diaz 1186,1186,41,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11187,Sage Grant 1187,1187,24,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11188,Drew Jensen 1188,1188,88,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11189,Avery Adams 1189,1189,71,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11190,Morgan Diaz 1190,1190,54,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11191,Jordan Grant 1191,1191,37,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11192,Casey Jensen 1192,1192,20,media,The account has a current project signal and a focused reason to reconnect.
+ACC-11193,Riley Adams 1193,1193,84,saas,Product usage signals are active and the account has a clear expansion conversation.
+ACC-11194,Taylor Diaz 1194,1194,67,fintech,Recent buying activity suggests the team is evaluating a near-term workflow change.
+ACC-11195,Quinn Grant 1195,1195,50,healthcare,The account has an engaged operations team and a timely follow-up window.
+ACC-11196,Reese Jensen 1196,1196,33,retail,Traffic and contact activity point to a useful opening for a first conversation.
+ACC-11197,Cameron Adams 1197,1197,97,logistics,A recent operational signal gives the rep a specific reason to call this week.
+ACC-11198,Parker Diaz 1198,1198,80,manufacturing,The account is showing early intent around process visibility and planning.
+ACC-11199,Sage Grant 1199,1199,63,professional_services,"A new stakeholder appeared in the account activity, creating a warm opening."
+ACC-11200,Zenith Holdings,1200,28,professional_services,The account has a quiet but credible workflow signal worth keeping in nurture.

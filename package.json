@@ -1,0 +1,10 @@
+{
+  "name": "call-list-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "check": "node --check app.js"
+  }
+}
