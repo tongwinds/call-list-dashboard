@@ -101,9 +101,12 @@ Validate these patterns before replacing the fixtures with the real export:
 - An account-name lookup
 - An unknown ID
 - The final account in the 1,200-row list
+- An account selected from the dropdown or account list instead of typed
 - The highest-ranked university or K-12 account
 - A Call now-only filtered view ordered by rank
 - A paid account selected from the list
+
+There are ten patterns above. The dropdown/account-list selection case is the pattern that was previously omitted when this section listed only nine.
 
 10. Documentation
 
